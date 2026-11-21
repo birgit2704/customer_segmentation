@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#4F8BF9"
+font = "sans serif"
+
+[client]
+showErrorDetails = false
+
+[browser]
+gatherUsageStats = false
