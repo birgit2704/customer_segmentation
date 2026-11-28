@@ -51,8 +51,8 @@ Generic marketing campaigns often result in lower engagement and wasted budget. 
 #### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/customer-segmentation.git
-cd customer-segmentation
+git clone https://github.com/birgit2704/customer_segmentation.git
+cd customer_segmentation
 ```
 
 #### 2. Create a virtual environment & install dependencies
@@ -134,8 +134,8 @@ Allgemein gehaltene Marketingkampagnen führen oft zu geringerer Interaktion und
 #### 1. Repository klonen
 
 ```bash
-git clone https://github.com/your-username/customer-segmentation.git
-cd customer-segmentation
+git clone https://github.com/birgit2704/customer_segmentation.git
+cd customer_segmentation
 ```
 
 #### 2. Virtuelle Umgebung erstellen & Abhängigkeiten installieren
